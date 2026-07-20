@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 1\\Mixamo\\mixamo3D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD4B2C5A-7242-31F2-F4CC-E10CC34CC835}|Assembly-CSharp.csproj|d:\\mis documentos\\desktop\\udla\\desarrollo de videojuegos\\progreso 1\\mixamo\\mixamo3d\\assets\\scripts\\playercontrols\\inputsystem_actions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD4B2C5A-7242-31F2-F4CC-E10CC34CC835}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontrols\\inputsystem_actions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD4B2C5A-7242-31F2-F4CC-E10CC34CC835}|Assembly-CSharp.csproj|d:\\mis documentos\\desktop\\udla\\desarrollo de videojuegos\\progreso 1\\mixamo\\mixamo3d\\assets\\scripts\\playercontrols\\thirdpersoncontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD4B2C5A-7242-31F2-F4CC-E10CC34CC835}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontrols\\thirdpersoncontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InputSystem_Actions.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 1\\Mixamo\\mixamo3D\\Assets\\Scripts\\PlayerControls\\InputSystem_Actions.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerControls\\InputSystem_Actions.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 1\\Mixamo\\mixamo3D\\Assets\\Scripts\\PlayerControls\\InputSystem_Actions.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerControls\\InputSystem_Actions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T02:28:49.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThirdPersonControler.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 1\\Mixamo\\mixamo3D\\Assets\\Scripts\\PlayerControls\\ThirdPersonControler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerControls\\ThirdPersonControler.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Desarrollo de Videojuegos\\Progreso 1\\Mixamo\\mixamo3D\\Assets\\Scripts\\PlayerControls\\ThirdPersonControler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerControls\\ThirdPersonControler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T02:14:44.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
